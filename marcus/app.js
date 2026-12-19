@@ -1,6 +1,6 @@
 const siteConfig = {
   profile: {
-    name: "Marcus VB",
+    name: "Marcus",
     initials: "M",
     image: "assets/marcus-vb-profile.jpeg",
     eyebrow: "ATOR • COMUNICADOR • CREATOR",
@@ -9,7 +9,7 @@ const siteConfig = {
   },
   contact: {
     email: "contatomarcusvb@gmail.com",
-    whatsapp: "5511930542013",
+    whatsapp: "5511945661955",
     partnershipMessage:
       "Olá, Marcus! Conheci seu trabalho pelo seu site e gostaria de conversar sobre uma possível parceria.",
     campaignMessage:
@@ -192,7 +192,7 @@ function hydrateContact() {
 }
 
 function hydrateFooter() {
-  bySelector("[data-footer-year]").textContent = `© ${new Date().getFullYear()} Marcus VB`;
+  bySelector("[data-footer-year]").textContent = `© ${new Date().getFullYear()} Marcus`;
   const instagram = siteConfig.links.find((link) => link.id === "instagram");
   bySelector("[data-footer-instagram]").href = instagram?.url || "#";
 }
